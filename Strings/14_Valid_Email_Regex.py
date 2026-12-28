@@ -22,3 +22,16 @@ if '@' in email and email.endswith(".com"):
     print("Valid")
 else:
     print("Invalid")
+
+
+import sys
+import re
+
+email = sys.stdin.readline().strip()
+
+pattern = r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
+
+if re.fullmatch(pattern, email):
+    print("Valid")
+else:
+    print("Invalid")
