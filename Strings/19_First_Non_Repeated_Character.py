@@ -14,7 +14,18 @@ aabb
 Output
 None
 """
-import sys
+str_val = input().strip()
 
-line = sys.stdin.readline().rstrip('\n').rstrip('\r')
-# Write your solution here
+# Print the first non-repeated character in s, or 'None'
+
+newstr = ""
+for ch in str_val:
+    #newstr = newstr+ch
+    if str_val.count(ch) == 1:
+        newstr = newstr+ch
+
+if newstr:
+    print(newstr[0])
+else:
+    print("None")
+
