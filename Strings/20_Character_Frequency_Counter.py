@@ -20,5 +20,13 @@ b: 1
 """
 import sys
 
-line = sys.stdin.readline().rstrip('\n').rstrip('\r')
-# Write your solution here
+s = input().strip()
+
+# Print each character and its count in first-appearance order, e.g. h=1
+empty = {}
+for ch in s:
+    empty[ch] =  s.count(ch)
+for ch in empty:
+    print(f"{ch}={empty[ch]}")
+   
+
